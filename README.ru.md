@@ -40,8 +40,8 @@
 ### 1. Клонирование репозитория
 
 ```bash
-git clone https://github.com/your-username/parking-management-system.git
-cd parking-management-system
+git clone https://github.com/svin2s-main/cv-parking-tg.git
+cd cv-parking-tg
 ```
 
 ### 2. Установка зависимостей
