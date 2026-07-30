@@ -84,12 +84,21 @@ python parking_system.py
 
 ## 📸 Screenshots
 
-- Interactive parking spot editor (`select_roi.py`)
 - Live monitoring dashboard
-- Telegram notifications
 - `/status` response with an annotated camera frame
 
+<p align="center">
+  <img src="./assets/1.jpg" width="400">
+  <img src="./assets/2.png" width="400">
+</p>
 ---
+
+## 🎥 Demo
+
+Watch the system in action:
+
+▶️ https://youtu.be/qx8nZ7Aw8h8
+--
 
 ## 📄 License
 
