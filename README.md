@@ -40,8 +40,8 @@ An intelligent real-time parking monitoring system powered by Computer Vision, Y
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/parking-management-system.git
-cd parking-management-system
+git clone https://github.com/svin2s-main/cv-parking-tg.git
+cd cv-parking-tg
 ```
 
 ### 2. Install Dependencies
