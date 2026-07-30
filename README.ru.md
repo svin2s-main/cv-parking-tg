@@ -84,13 +84,22 @@ python parking_system.py
 
 ## 📸 Скриншоты
 
-- Интерактивная разметка парковочных мест (`select_roi.py`)
 - Интерфейс мониторинга
-- Telegram-уведомления
 - Ответ на команду `/status` со снимком камеры
 
----
+<p align="center">
+  <img src="./assets/1.jpg" width="400">
+  <img src="./assets/2.png" width="400">
+</p>
 
+---
+## 🎥 Демонстрация
+
+Посмотрите работу системы:
+
+▶️ https://youtu.be/qx8nZ7Aw8h8
+
+---
 ## 📄 Лицензия
 
 MIT
